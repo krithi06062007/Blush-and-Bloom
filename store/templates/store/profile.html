@@ -1,0 +1,24 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile - Blush & Bloom</title>
+    <link rel="stylesheet" href="{% static 'store/style.css' %}">
+</head>
+
+<body>
+    <section class="profile-container"></section>
+        <h1>Blush & Bloom</h1>
+        <h2>My Profile</h2>
+
+        <p><strong>Name:</strong> {{ user.first_name }}</p>
+        <p><strong>Email:</strong> {{ user.email }}</p>
+
+        <a href="/">Back to Home</a>
+        <br><br>
+        <a href="/logout/">Logout</a>
+    </section>
+</body>
+</html>

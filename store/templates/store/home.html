@@ -1,0 +1,363 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blush & Bloom</title>
+    <link rel="stylesheet" href="{% static 'store/style.css' %}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Blush & Bloom
+            <div class="cart">
+    🛒 Cart: <span id="cart-count">0</span>
+</div>
+        </div>
+<ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="#collections">Shop</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+
+    {% if user.is_authenticated %}
+        <li><a href="#">Welcome, {{ user.first_name }}</a></li>
+        <li><a href="/logout/">Logout</a></li>
+    {% else %}
+        <li><a href="/login/">Login</a></li>
+        <li><a href="/signup/">Sign Up</a></li>
+    {% endif %}
+
+    <li><a href="#history">Order History</a></li>
+    {% if user.is_authenticated %}
+    <li><a href="/profile/">My Profile</a></li>
+{% endif %}
+</ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to Blush & Bloom</h1>
+        <p>Discover beauty in every little detail.</p>
+        <a href="#collections" class="shop-btn">Shop Now</a>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="collections">
+        <h2>Our Collections</h2>
+        <p>Explore our beautiful collections</p>
+        <div class="search-box">
+    <input type="text" id="searchInput"
+        placeholder="Search your favourite products...">
+    <button onclick="searchProducts()">Search</button>
+</div>
+
+<div class="category-filter">
+    <button onclick="filterCategory('all')">All</button>
+    <button onclick="filterCategory('fashion')">Fashion</button>
+    <button onclick="filterCategory('beauty')">Beauty</button>
+    <button onclick="filterCategory('accessories')">Accessories</button>
+</div>
+        <div class="product-container">
+
+            <div class="product-card" data-category="fashion">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500" alt="Fashion">
+                <h3>Fashion</h3>
+                <p>Explore latest styles</p>
+                <button>View More</button>
+            </div>
+            <div class="product-card" data-category="fashion">
+    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500" alt="Pink Dress">
+
+    <h3>Pink Dress</h3>
+
+    <p>Elegant fashion collection</p>
+    <h4>₹999</h4>
+
+    <button onclick="addToCart('Pink Dress', 999)">
+        Add to Cart
+    </button>
+</div>
+<div class="product-card" data-category="fashion">
+    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500" alt="Floral Top">
+    <h3>Floral Top</h3>
+    <p>Beautiful floral design</p>
+    <h4>₹699</h4>
+    <button onclick="addToCart('Floral Top', 699)">
+    Add to Cart
+</button>
+</div>
+
+            <div class="product-card" data-category="beauty">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500" alt="Beauty">
+                <h3>Beauty</h3>
+                <p>Discover beauty essentials</p>
+                <button>View More</button>
+            </div>
+            <div class="product-card" data-category="beauty">
+    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500" alt="Makeup Kit">
+    <h3>Makeup Kit</h3>
+    <p>Everyday beauty essentials</p>
+    <h4>₹499</h4>
+    <button onclick="addToCart('Makeup Kit', 499)">
+    Add to Cart
+</button>
+</div>
+
+            <div class="product-card" data-category="accessories">
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500" alt="Accessories">
+                <h3>Accessories</h3>
+                <p>Complete your look</p>
+                <button>View More</button>
+            </div>
+            <div class="product-card" data-category="accessories">
+    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500" alt="Elegant Jewellery">
+    <h3>Elegant Jewellery</h3>
+    <p>Beautiful everyday accessories</p>
+    <h4>₹799</h4>
+    <button onclick="addToCart('Elegant Jewellery', 799)">
+    Add to Cart
+</button>
+</div>
+
+        </div>
+    </section>
+<!-- Why Choose Us Section -->
+<section class="why-us">
+    <h2>Why Choose Blush & Bloom?</h2>
+
+    <div class="features">
+        <div class="feature-card">
+            <h3>✨ Quality Products</h3>
+            <p>Carefully selected products just for you.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>💗 Beautiful Collections</h3>
+            <p>Discover styles that make every day special.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>📦 Easy Shopping</h3>
+            <p>Enjoy a simple and smooth shopping experience.</p>
+        </div>
+    </div>
+</section>
+<!-- About Us Section -->
+<section class="about" id="about">
+    <h2>About Blush & Bloom</h2>
+
+    <p>
+        Blush & Bloom is your destination for beautiful
+        fashion, beauty and accessories.
+        We bring you lovely collections to make
+        every moment special.
+    </p>
+</section>
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>We would love to hear from you!</p>
+
+    <p>Email: blushandbloom@gmail.com</p>
+    <p>Phone: +91 00000000000</p>
+</section>
+<!-- Footer Section -->
+<footer class="footer">
+    <h2>Blush & Bloom</h2>
+    <p>Beauty, fashion and happiness in every detail.</p>
+
+    <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Blush & Bloom. All Rights Reserved.
+    </p>
+</footer>
+<script>
+    let cartCount = 0;
+    let selectedCategory = "all";
+    let cartItems = [];
+    let orderHistory = [];
+
+    function addToCart(productName, price) {
+        cartCount++;
+
+        cartItems.push({
+            name: productName,
+            price: price
+        });
+
+        document.getElementById("cart-count").innerText = cartCount;
+
+        displayCart();
+    }
+
+    function displayCart() {
+        let cartHTML = "";
+        let total = 0;
+
+        cartItems.forEach((item, index) => {
+            cartHTML += `
+                <p>
+                    ${item.name} - ₹${item.price}
+                    <button onclick="removeItem(${index})">Remove</button>
+                </p>
+            `;
+
+            total += item.price;
+        });
+
+        document.getElementById("cart-items").innerHTML =
+            cartItems.length === 0 ? "Your cart is empty!" : cartHTML;
+
+        document.getElementById("cart-total").innerText =
+            "Total: ₹" + total;
+    }
+
+    function displayOrderHistory() {
+    let historyHTML = "";
+
+    orderHistory.forEach(function(order, index) {
+        historyHTML += `
+            <div class="order-card">
+                <h3>Order ${index + 1}</h3>
+                <p>Items: ${order.items}</p>
+                <p>Total: ₹${order.total}</p>
+                <p>Date: ${order.date}</p>
+                <p>Status: Order Placed</p>
+            </div>
+        `;
+    });
+
+    document.getElementById("order-list").innerHTML =
+        orderHistory.length === 0
+        ? "No orders placed yet!"
+        : historyHTML;
+}
+    function removeItem(index) {
+        cartItems.splice(index, 1);
+        cartCount = cartItems.length;
+
+        document.getElementById("cart-count").innerText = cartCount;
+
+        displayCart();
+    }
+   
+function placeOrder(event) {
+    event.preventDefault();
+
+    if (cartItems.length === 0) {
+        alert("Your cart is empty!");
+        return;
+    }
+
+    let items = cartItems.map(function(item) {
+        return item.name;
+    }).join(", ");
+
+    let total = cartItems.reduce(function(sum, item) {
+        return sum + item.price;
+    }, 0);
+
+    document.getElementById("checkout-items").value = items;
+    document.getElementById("checkout-total").value = total;
+
+    event.target.submit();
+}
+
+function searchProducts() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+
+    let products = document.querySelectorAll(".product-card");
+
+    products.forEach(function(product) {
+        let name = product.querySelector("h3").innerText.toLowerCase();
+
+        if (name.includes(input)) {
+            product.style.display = "block";
+        } else {
+            product.style.display = "none";
+        }
+    });
+}
+function filterCategory(category) {
+    let products = document.querySelectorAll(".product-card");
+
+    products.forEach(function(product) {
+        let productCategory = product.dataset.category;
+
+        if (category === "all" || productCategory === category) {
+            product.style.display = "block";
+        } else {
+            product.style.display = "none";
+        }
+    });
+}
+</script>
+<section class="cart-section" id="cart">
+    <h2>My Shopping Cart</h2>
+    <div id="cart-items">
+        Your cart is empty!
+    </div>
+    <h3 id="cart-total">Total: ₹0</h3>
+</section>
+<section class="order-history" id="history">
+    <h2>My Order History</h2>
+
+   
+<div id="order-list">
+
+    {% if user.is_authenticated %}
+
+        {% for order in orders %}
+            <div class="order-card">
+                <h3>Order {{ order.id }}</h3>
+
+                <p>Items: {{ order.items }}</p>
+
+                <p>Total: ₹{{ order.total }}</p>
+
+                <p>Date: {{ order.order_date }}</p>
+
+                <p>Status: {{ order.status }}</p>
+            </div>
+        {% empty %}
+            <p>No orders placed yet!</p>
+        {% endfor %}
+
+    {% else %}
+        <p>Please login to view your orders.</p>
+    {% endif %}
+
+</div>
+
+<section class="checkout" id="checkout">
+    <h2>Checkout</h2>
+
+    
+<form method="POST" action="/checkout/" onsubmit="placeOrder(event)">
+    {% csrf_token %}
+
+    <input type="hidden" name="items" id="checkout-items">
+    <input type="hidden" name="total" id="checkout-total">
+
+    <input type="text" name="customer_name" placeholder="Your Name" required>
+
+    <input type="text" name="address" placeholder="Your Address" required>
+
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+
+    <button type="submit">Place Order</button>
+</form>
+
+</section>
+</body>
+</html>

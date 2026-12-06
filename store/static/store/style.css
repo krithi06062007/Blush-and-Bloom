@@ -1,0 +1,525 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF8F2;
+    font-family: Arial, sans-serif;
+    color: #59443F;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 55px;
+    color: #D889A5;
+    text-align: center;
+    margin-top: 100px;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    color: #8C716D;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 15px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #FCE8EC;
+}
+
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    font-weight: bold;
+    color: #C66F91;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #59443F;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #D889A5;
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #FFF1F3;
+}
+
+.hero h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 60px;
+    color: #C66F91;
+}
+
+.shop-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #D889A5;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.products {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.products h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 48px;
+    color: #C66F91;
+    margin-bottom: 10px;
+}
+
+.products p {
+    font-size: 16px;
+    color: #8C716D;
+}
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.product-card {
+    background-color: #FFF8F2;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product-card h3 {
+    color: #C66F91;
+    font-size: 22px;
+}
+
+.product-card p {
+    color: #8C716D;
+}
+
+.product-card button {
+    background-color: #D889A5;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.product-card button:hover {
+    background-color: #C66F91;
+    transform: scale(1.05);
+}
+
+.product-card button:hover {
+    background-color: #C66F91;
+}
+/* Why Choose Us Section */
+.why-us {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #FCE8EC;
+}
+
+.why-us h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    color: #C66F91;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background-color: #FFF8F2;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.feature-card h3 {
+    color: #C66F91;
+}
+
+.feature-card p {
+    color: #8C716D;
+    font-size: 15px;
+}
+/* Footer Section */
+.footer {
+    background-color: #C66F91;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 36px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 25px;
+}
+/* About Us Section */
+.about {
+    text-align: center;
+    padding: 60px 100px;
+    background-color: #FFF1F3;
+}
+
+.about h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    color: #C66F91;
+}
+
+.about p {
+    color: #8C716D;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+/* Contact Section */
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #FFF8F2;
+}
+
+.contact h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    color: #C66F91;
+}
+
+.contact p {
+    color: #8C716D;
+    font-size: 16px;
+    margin: 12px;
+}
+.cart-section {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #FFF1F3;
+}
+
+.cart-section h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    color: #C66F91;
+}
+
+#cart-items {
+    color: #59443F;
+    font-size: 17px;
+    margin: 20px;
+}
+
+#cart-total {
+    color: #C66F91;
+    font-size: 22px;
+}
+.checkout {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #FFF8F2;
+}
+
+.checkout h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    color: #C66F91;
+}
+
+.checkout form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: auto;
+}
+
+.checkout input {
+    padding: 14px;
+    border: 1px solid #E8B8C8;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.checkout button {
+    background-color: #D889A5;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+/* Login Page */
+
+.login-container {
+    width: 350px;
+    margin: 80px auto;
+    padding: 35px;
+    background-color: #FFF1F3;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.login-container h1 {
+    font-family: 'Dancing Script', cursive;
+    color: #C66F91;
+    font-size: 38px;
+    margin: 0;
+}
+
+.login-container h2 {
+    color: #59443F;
+}
+
+.login-container input {
+    width: 90%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #E8B8C8;
+    border-radius: 10px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 13px;
+    background-color: #D889A5;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.login-container a {
+    color: #C66F91;
+    text-decoration: none;
+}
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px auto;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 12px;
+    border: 1px solid #E8B8C8;
+    border-radius: 20px;
+    outline: none;
+}
+
+.search-box button {
+    background-color: #D889A5;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #C66F91;
+}
+/* Category Filter */
+
+.category-filter {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px auto;
+    flex-wrap: wrap;
+}
+
+.category-filter button {
+    background-color: #FCE8EC;
+    color: #C66F91;
+    border: 1px solid #E8B8C8;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-filter button:hover {
+    background-color: #C66F91;
+    color: white;
+    transform: translateY(-3px);
+}
+.product-card {
+    box-shadow: 0 5px 15px rgba(198, 111, 145, 0.15);
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 25px rgba(198, 111, 145, 0.3);
+    transform: translateY(-8px);
+}
+.order-history {
+    background-color: #FFF8F2;
+    padding: 40px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.order-history h2 {
+    color: #C66F91;
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+}
+
+#order-list {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(198, 111, 145, 0.15);
+    max-width: 600px;
+    margin: 20px auto;
+    color: #59443F;
+}
+.order-card {
+    background: #FCE8EC;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 15px;
+    max-width: 500px;
+    text-align: left;
+    border-left: 5px solid #C66F91;
+    transition: 0.3s;
+}
+
+.order-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(198, 111, 145, 0.2);
+}
+
+.order-card h3 {
+    color: #C66F91;
+}
+
+.order-card p {
+    color: #59443F;
+    margin: 8px 0;
+}
+.top-btn {
+    background-color: #C66F91;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    display: block;
+    margin: 20px auto;
+    transition: 0.3s;
+}
+
+.top-btn:hover {
+    background-color: #A94F73;
+    transform: translateY(-3px);
+}
+/* Profile Page */
+
+.profile-container {
+    background: #FFF8F2;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 35px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(198, 111, 145, 0.2);
+}
+
+.profile-container h1 {
+    color: #C66F91;
+    font-size: 32px;
+}
+
+.profile-container h2 {
+    color: #59443F;
+}
+
+.profile-container p {
+    background: #FCE8EC;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.profile-container a {
+    display: inline-block;
+    background: #C66F91;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+}

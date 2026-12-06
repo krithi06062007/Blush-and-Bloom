@@ -1,0 +1,36 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up - Blush & Bloom</title>
+    <link rel="stylesheet" href="{% static 'store/style.css' %}">
+</head>
+
+<body>
+
+    <section class="login-container">
+        <h1>Blush & Bloom</h1>
+        <h2>Create Account</h2>
+        <p>Join our beautiful collection!</p>
+
+        <form method="POST">
+    {% csrf_token %}
+            <input type="text" name="full_name" placeholder="Full Name" required>
+
+<input type="email" name="email" placeholder="Email Address" required>
+
+<input type="password" name="password" placeholder="Create Password" required>
+
+<input type="password" name="confirm_password" placeholder="Confirm Password" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+
+        <p>Already have an account? <a href="/login/">Login</a></p>
+
+        <a href="/">Back to Home</a>
+    </section>
+
+</body>
+</html>
